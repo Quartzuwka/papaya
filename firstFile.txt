@@ -1,7 +1,7 @@
 changed
 changed
-Added firstFile.txt to git_1
-Added firstFile.txt to git_1
+changed 2
+changed 2
 Added firstFile.txt to git_1
 Added firstFile.txt to git_1
 Added firstFile.txt to git_1
